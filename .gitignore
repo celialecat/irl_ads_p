@@ -1,0 +1,10 @@
+node_modules
+.turbo
+.next
+*.tsbuildinfo
+.expo
+dist
+.env
+.env.local
+supabase/.branches
+supabase/.temp

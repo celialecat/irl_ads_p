@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Beaconly",
+    "slug": "beaconly",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": ["expo-location", "expo-notifications"],
+    "ios": { "supportsTablet": true },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_CONNECT",
+        "POST_NOTIFICATIONS"
+      ]
+    }
+  }
+}
