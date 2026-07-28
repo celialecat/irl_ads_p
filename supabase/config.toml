@@ -1,0 +1,11 @@
+project_id = "irl-ads"
+[api]
+enabled = true
+[db]
+port = 54322
+[studio]
+enabled = true
+[auth]
+enabled = true
+[realtime]
+enabled = true

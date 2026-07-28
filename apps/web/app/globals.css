@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --ink: #111827;
+  --muted: #667085;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f7f8fa;
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.grid-bg {
+  background-image:
+    linear-gradient(#e7e9ee 1px, transparent 1px),
+    linear-gradient(90deg, #e7e9ee 1px, transparent 1px);
+  background-size: 38px 38px;
+}
